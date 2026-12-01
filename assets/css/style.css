@@ -52,9 +52,9 @@ tableA th {
 
 .box {
 text-align:center;
-border:1px gray solid;
-padding:12px;auto-fit
-background: #fff;
+padding:12px;
+background-color: rgba(255, 255, 255, 0.8);
+
 border-radius: 6px;
 }
 
@@ -80,7 +80,6 @@ border-radius: 6px;
   justify-content: flex-end;
   gap: 0.5rem;
   padding: 1rem;
-  border: 2px solid #fff;
   border-radius: 8px;
 
   background-image: url("https://upload.wikimedia.org/wikipedia/commons/5/59/OneDrive_Folder_Icon.svg");
