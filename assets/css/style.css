@@ -27,9 +27,16 @@ tableA th {
   max-width: 700px;
   height: auto;
   margin: 0 auto;
+ filter:
+    drop-shadow(2px 0 0 #fff)
+    drop-shadow(-2px 0 0 #fff)
+    drop-shadow(0 2px 0 #fff)
+    drop-shadow(0 -2px 0 #fff)
+    drop-shadow(1px 1px 0 #fff)
+    drop-shadow(-1px 1px 0 #fff)
+    drop-shadow(1px -1px 0 #fff)
+    drop-shadow(-1px -1px 0 #fff);
 }
-
-
 @keyframes color {
     0%{background: yellow;}
     100%{background: #D5FFFF;}
