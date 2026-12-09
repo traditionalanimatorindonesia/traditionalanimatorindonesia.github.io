@@ -18,16 +18,15 @@
 <body>
 	
 <div class="banner">
-  <img src="assets/img/banner.png" alt="Banner">
+  <img src="assets/img/walks.webp" alt="Banner">
 </div>
 <br>
 
 <div class="container">
   <div class="box">
-	  
+	  <h3 class="box-titlebar">Selamat Datang di Website!</h3>
 	  <b>Traditional Animator Indonesia</b> adalah Online Group, Dimana kita memposting karya Animasi 2D dengan teknik hand-drawn (Frame by Frame).
-	  
-	  <h3>Online Group & Sosmed</h3>
+	  <p><b>Gabung Online Group & Follow Sosmed :</b></p>
   <div class="social-grid">
 	  
 	  <a  target="_blank" rel="noopener noreferrer" href="https://discord.gg/cjbR5AXcpj">
@@ -68,27 +67,34 @@
 </div>
 
 <div class="box">
+	<h3 class="box-titlebar">Halaman</h3>
   <ul class="file-list">
 <!--
     <li><a href="pages/Pipeline/index.html">Pipeline</a></li>
 -->
-    <li><a href="pages/ListSoftware/index.html">Software Animasi</a></li>
+    <li><a href="pages/ListSoftware/index.html">Softwares</a></li>
     <li><a href="pages/Downloads/index.html">Samples</a></li>
     <li><a href="pages/Templates/index.html">Templates</a></li>
+<!--
     <li><a href="https://spikysaurus.github.io/pages/AnimeGlossary/index.html">Anime Glossary</a></li>
+-->
+<!--
     <li><a href="pages/ListTool/index.html">Tools</a></li>
+-->
+<!--
     <li><a href="pages/ListWebsite/index.html">Website Referensi</a></li>
+-->
   </ul>
 </div>
 
 
 <div class="box" style="display:none;">
-  <h2>Artikel</h2>
+  <h3 class="box-titlebar">Artikel</h3>
   <p id="List">Belum ada</p>
 </div>
 
 <div class="box">
-  <h3>Events</h3>
+  <h3 class="box-titlebar">Events</h3>
   <div class="event-grid" id="eventGrid"></div>
 </div>
 
@@ -125,7 +131,7 @@
 
   const eventGrid = document.querySelector("#eventGrid");
 
-  const noImage = "https://upload.wikimedia.org/wikipedia/commons/7/78/Provinces_of_Indonesia_(1967%E2%80%931976).svg";
+  const noImage = "https://upload.wikimedia.org/wikipedia/commons/b/b4/Tv_color_bars.svg";
 
 events.forEach((event) => {
   const card = document.createElement(event.url ? "a" : "article");
@@ -137,9 +143,25 @@ events.forEach((event) => {
     card.rel = "noopener noreferrer";
   }
 
-  const titlebar = document.createElement("div");
-  titlebar.className = "event-titlebar";
-  titlebar.textContent = event.title;
+const titlebar = document.createElement("div");
+titlebar.className = "event-titlebar";
+
+const title = document.createElement("span");
+title.className = "event-title";
+title.textContent = event.title;
+titlebar.appendChild(title);
+
+if (event.url) {
+  const icon = document.createElement("img");
+  icon.className = "event-link-icon";
+  icon.src =
+    "https://upload.wikimedia.org/wikipedia/commons/b/bf/Codex_icon_link_(v2.6).svg";
+  icon.alt = "Link available";
+  icon.setAttribute("aria-hidden", "true");
+  icon.addEventListener("error", () => icon.remove());
+  titlebar.appendChild(icon);
+}
+
 
   const image = document.createElement("img");
   image.className = "event-image";
@@ -234,12 +256,7 @@ events.forEach((event) => {
 
 </body>
 <footer>
-	
-<!--
-<img style="width:100%;border:2px solid black;border-radius:10px;" src="assets/img/walks.webp"><br>
--->
-<p>
-	Website by <a href="https://spikysaurus.github.io/" target="_blank">Spikysaurus</a> 𖤓 Last updated 2026-12-01
+	Website by <a href="https://spikysaurus.github.io/" target="_blank">Spikysaurus</a> 𖤓 Last updated 2026-12-09
 	</p>
 </footer>
 
