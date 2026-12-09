@@ -264,17 +264,3 @@ background-color:white;
     transform: none;
   }
 }
-
-footer {
-  min-height: 60px;
-  display: grid;
-  place-items: center;
-}
-
-footer span {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-}
-
-
