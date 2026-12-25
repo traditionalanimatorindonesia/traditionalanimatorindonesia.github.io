@@ -3,98 +3,75 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <link rel="stylesheet" href="../../assets/css/grid_style.css"> 
+  <link rel="stylesheet" href="../../assets/css/style.css"> 
+  <script src="../../assets/js/clouds.js"></script>
   <base target="_blank">
     <meta charset="UTF-8">
-    <meta property="og:title" content="Template Animasi" />
+    <meta property="og:title" content="File Animasi" />
     <meta property="og:description" content="Kumpulan Template Animasi, E-Conte, Settei, Palette Anime" />
     <meta property="og:image" content="https://traditionalanimatorindonesia.github.io/assets/img/icon.png" />
-
+	
 </head>
 <body>
-  <main class="container">
-    <section class="header">
-      <h1>Project Files</h1>
-      <p>Kumpulan raw file animasi 2D yang di upload oleh animator T.A.I yang dapat di download secara gratis</p>
-    </section>
-
-    <section class="grid">
-    
-      <article class="card">
-          <img src="assets/thumbnail.jpg" alt="Forest and mountains" />
-        <div class="content">
-          <h2 class="title">Beast Rising</h2>
-          <p class="meta">CSP .clip file</p>
-          <div class="actions">
-            <a class="btn" href="https://sadewoo.gumroad.com/l/pbYLL" download>Gumroad</a>
-            <a href="https://spikysaurus.github.io"><button class="btn ghost" type="button">Sadewoo</button></a>
-          </div>
-        </div>
-      </article>
-
-      <article class="card">
-          <img src="assets/thumbnail.jpg" alt="M" />
-        <div class="content">
-          <h2 class="title">Cat vs Fish</h2>
-          <p class="meta">Blender .blend file</p>
-          <div class="actions">
-          <a class="btn" href="https://sadewoo.gumroad.com/l/CatVsFish" download>Gumroad</a>
-            <a href="https://spikysaurus.github.io"><button class="btn ghost" type="button">Sadewoo</button></a>
-          </div>
-        </div>
-      </article>
-
-      <article class="card">
-          <img src="assets/thumbnail.jpg" alt="" />
-        <div class="content">
-          <h2 class="title">Kureiji Ollie</h2>
-          <p class="meta">Opentoonz/Tahoma2D file</p>
-          <div class="actions">
-            <a class="btn" href="https://bagusseno.gumroad.com/l/ollie" download>Gumroad</a>
-            <a href="https://x.com/bagusseno"><button class="btn ghost" type="button">BagusSeno</button></a>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-          <img src="assets/thumbnail.jpg" alt="Typography poster" />
-        <div class="content">
-          <h2 class="title">Animation Test</h2>
-          <p class="meta">Blender .blend file</p>
-          <div class="actions">
-            <a class="btn" href="https://studio.blender.org/training/grease-pencil-fundamentals/5d401068a51fc10b45759f99/" download>Visit Page</a>
-            <a href="https://www.youtube.com/@nasiijau"><button class="btn ghost" type="button">Nasiijau</button></a>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-          <img src="assets/thumbnail_blender.jpg" alt="Typography poster" />
-        <div class="content">
-          <h2 class="title">Grease Pencil Samples</h2>
-          <p class="meta">Blender .blend file</p>
-          <div class="actions">
-            <a class="btn" href="https://studio.blender.org/training/grease-pencil-fundamentals/chapter/5b642e25bf419c1042056fc6/" download>Visit Page</a>
-            <a href="https://blender.org"><button class="btn ghost" type="button">Blender</button></a>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-          <img src="assets/thumbnail_opentoonz.jpg" alt="" />
-        <div class="content">
-          <h2 class="title">Opentoonz Sample</h2>
-          <p class="meta">Opentoonz/Tahoma2D file</p>
-          <div class="actions">
-            <a class="btn" href="https://opentoonz.github.io/e/download/sample.html" download>Visit Page</a>
-            <a href="https://opentoonz.github.io/e/"><button class="btn ghost" type="button">Opentoonz</button></a>
-          </div>
-        </div>
-      </article>
-      
-      
-    </section>
-  </main>
+	
+<nav class="nav-bar">
+	<a href="../../index.html" class="wii">
+		<div class="nav-card">
+			<label>‎Beranda</label>
+		</div>
+	</a>
+</nav>
+	
+<div class="box">
+  <h3 class="box-titlebar">File Animasi</h3>
+      <p>Kumpulan file animasi yang dapat di download secara gratis untuk di pelajari</p>
+    <section class="grid" id="resource-grid"></section>
+  </div>
+  
 </body>
+
+<script>
+	const items = [
+  {image:"assets/thumbnail.jpg",alt:"Forest and mountains",title:"Beast Rising",meta:"CSP .clip file",actions:[
+    {label:"Gumroad",url:"https://sadewoo.gumroad.com/l/pbYLL",download:true},
+    {label:"Sadewoo",url:"https://spikysaurus.github.io",ghost:true}
+  ]},
+  {image:"assets/thumbnail.jpg",alt:"Cat vs Fish",title:"Cat vs Fish",meta:"Blender .blend file",actions:[
+    {label:"Gumroad",url:"https://sadewoo.gumroad.com/l/CatVsFish",download:true},
+    {label:"Sadewoo",url:"https://spikysaurus.github.io",ghost:true}
+  ]},
+  {image:"assets/thumbnail.jpg",alt:"",title:"Kureiji Ollie",meta:"Opentoonz/Tahoma2D file",actions:[
+    {label:"Gumroad",url:"https://bagusseno.gumroad.com/l/ollie",download:true},
+    {label:"BagusSeno",url:"https://x.com/bagusseno",ghost:true}
+  ]},
+  {image:"assets/thumbnail.jpg",alt:"Typography poster",title:"Animation Test",meta:"Blender .blend file",actions:[
+    {label:"Visit Page",url:"https://studio.blender.org/training/grease-pencil-fundamentals/5d401068a51fc10b45759f99/",download:true},
+    {label:"Nasiijau",url:"https://www.youtube.com/@nasiijau",ghost:true}
+  ]},
+  {image:"assets/thumbnail_blender.jpg",alt:"Typography poster",title:"Grease Pencil Samples",meta:"Blender .blend file",actions:[
+    {label:"Visit Page",url:"https://studio.blender.org/training/grease-pencil-fundamentals/chapter/5b642e25bf419c1042056fc6/",download:true},
+    {label:"Blender",url:"https://blender.org",ghost:true}
+  ]},
+  {image:"assets/thumbnail_opentoonz.jpg",alt:"",title:"Opentoonz Sample",meta:"Opentoonz/Tahoma2D file",actions:[
+    {label:"Visit Page",url:"https://opentoonz.github.io/e/download/sample.html",download:true},
+    {label:"Opentoonz",url:"https://opentoonz.github.io/e/",ghost:true}
+  ]}
+];
+
+document.querySelector(".grid").innerHTML = items.map(item => `
+  <article class="card">
+    ${item.image ? `<div class="thumbnail-wrap">
+      <img class="thumbnail" src="${item.image}" alt="${item.alt || ""}" onerror="this.closest('.thumbnail-wrap').remove()">
+      <div class="thumbnail-links">${item.actions.filter(a => a.ghost).map(a => `<a class="ghost" href="${a.url}">${a.label}</a>`).join("")}</div>
+    </div>` : ""}
+    <div class="content">
+      <div class="title">${item.title}</div>
+      ${item.meta ? `<div class="meta">${item.meta}</div>` : ""}
+      <div class="actions">${item.actions.filter(a => !a.ghost).map(a => `<a class="btn" href="${a.url}"${a.download ? " download" : ""}>${a.label}</a>`).join("")}</div>
+    </div>
+  </article>
+`).join("");
+
+</script>
 </html>
 
