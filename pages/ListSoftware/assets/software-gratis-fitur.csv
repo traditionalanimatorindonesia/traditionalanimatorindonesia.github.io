@@ -1,0 +1,24 @@
+Feature,Blender,OpenToonz / Tahoma2D,Krita,Pencil2D,Drawpile
+Camera,Yes,Yes,No,Yes,No
+3D,Yes,No,No,No,No
+Vector,Yes,Yes,Yes,Yes,No
+Raster,No,Yes,Yes,Yes,Yes
+Instanced Drawing,"Planned,https://code.blender.org/2023/05/the-next-big-step-grease-pencil-3-0/#reworked-timeline",Yes,Yes,No,Yes
+Multi-frame editing,Yes,No,No,No,No
+Vector Interpolation,Yes,Yes,No,No,No
+Custom Brush,Yes,Yes,Yes,No,Yes
+Import Audio/Video,Yes,Yes,Yes,Yes,No
+Shift & Trace,"Planned,https://projects.blender.org/blender/blender/pulls/168573","Yes,https://youtu.be/kGeyjC9Ag5c?t=81",No,No,No
+Audio Scrubbing,"Yes,https://www.youtube.com/watch?v=9dogPoYe0Ic",Yes,Yes,Yes,No
+Storyboarding (PDF Export),No,No,"Yes,https://www.youtube.com/watch?v=wiL_epzXdy8",No,No
+Storyboarding (Animatic Form),Yes,"Yes,https://www.youtube.com/watch?v=YrnjQ9h9y7k","Yes,https://www.youtube.com/watch?v=wiL_epzXdy8",No,No
+Video Editing,Yes,No,No,No,No
+Compositing,Yes,Yes,No,No,No
+Scanner,No,"Yes,https://www.youtube.com/watch?v=EMQ3etCE_-Y",No,No,No
+Layer Tweening,Yes,Yes,Yes,No,"Planned,https://docs.drawpile.net/devblog/2024/03/11/animation.html"
+Cutout/Rigging,Yes,Yes,No,No,No
+OCA Export,No,"Tahoma2D,https://github.com/tahoma2d/tahoma2d/pull/1397","Yes,https://rxlaboratorio.org/rx-tool/oca-for-krita/",No,No
+OCA Import,"Addon,http://bluik.rxlab.guide/oca/#oca-in-blender","Tahoma2D,https://github.com/tahoma2d/tahoma2d/pull/1397",No,No,No
+XDTS Export,"Addon, https://youtu.be/5hAD4-rfbgo",Yes,No,No,No
+XDTS Import,No,Yes,No,No,No
+Addons/Plugins,Yes,Yes,Yes,No,No
