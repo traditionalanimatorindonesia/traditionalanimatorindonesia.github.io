@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+	
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <meta property="og:title" content="Lomba Animasi #1" />
+    <meta property="og:description" content="" />
+    <meta property="og:image" content="https://traditionalanimatorindonesia.github.io/assets/img/icon.png" />
+	
+	<link rel="stylesheet" href="../../assets/css/style.css"> 
+	<script src="../../assets/js/clouds.js"></script>
+	
+</head>
+<body>
+	
+<nav class="nav-bar">
+	<a href="../../index.html" class="wii" target="_self">
+		<div class="nav-card">
+			<label>‎Beranda</label>
+		</div>
+	</a>
+</nav>
+	
+<div class="box">
+  <h3 class="box-titlebar">Galeri</h3>
+      <p>Berisi gambar-gambar yang berhubungan dengan Traditional Animator Indonesia</p>
+  </div>
+ 
+<div class="box">
+   <section class="grid" id="resource-grid"></section>
+</div>
+
+<style>
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+}
+.card {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+.card:hover{
+	opacity:0.5;
+	}
+.card a {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+.thumbnail {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+</style>
+
+<script>
+const items = [
+  {image:"../../assets/img/Banner.png"},
+  {image:"../../assets/img/icon.png"},
+  {image:"../../assets/img/icon_notext.png"},
+  {image:"../../assets/img/komik.png"},
+  {image:"../../assets/img/pupu_dudu_settei.png"},
+  {image:"../../assets/img/pupu_walk.gif"},
+  {image:"../../assets/img/sticker_bulan.png"},
+  {image:"../../assets/img/sticker_cakar.png"},
+  {image:"../../assets/img/sticker_corat_coret.png"},
+  {image:"../../assets/img/sticker_dudu_sedih.png"},
+  {image:"../../assets/img/sticker_salam_tai.png"},
+  {image:"../../assets/img/sticker_sepeda.png"},
+  {image:"../../assets/img/sticker_turu.png"},
+  {image:"../../assets/img/walks.webp"}
+];
+
+document.addEventListener("DOMContentLoaded", () => {
+  const grid = document.querySelector(".grid");
+  if (!grid) return console.error('Add a container with class="grid".');
+
+  grid.innerHTML = items.map(item => `
+    <article class="card">
+      <a href="${item.image}" target="_blank" rel="noopener noreferrer">
+        <img class="thumbnail" src="${item.image}" alt=""
+             onerror="this.closest('.card').remove()">
+      </a>
+    </article>
+  `).join("");
+});
+</script>
+
+
+</body>
+</html>
+

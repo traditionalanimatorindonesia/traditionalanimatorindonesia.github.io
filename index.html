@@ -76,6 +76,7 @@
 	<h3 class="box-titlebar">Halaman</h3>
   <ul class="file-list">
     <li><a href="pages/download/index.html">Download</a></li>
+    <li><a href="pages/galeri/index.html">Galeri</a></li>
   </ul>
 </div>
 
@@ -86,23 +87,23 @@
 </div>
 
 <div class="box">
-  <h3 class="box-titlebar">Events</h3>
+  <h3 class="box-titlebar">Acara</h3>
   <div class="event-grid" id="eventGrid"></div>
 </div>
 
 <div class="box">
-    Website by <a href="https://spikysaurus.github.io/" target="_blank">Spikysaurus</a><br>Last updated <b>2026-12-28</b>
+    Website by <a href="https://spikysaurus.github.io/" target="_blank">Spikysaurus</a><br>Update : <b>2027-01-01</b>
 </div>
 
 <script>
   const events = [
-	//~ {
-      //~ title: "Lomba Animasi #2",
-      //~ image: "",
-      //~ description: "Lomba animasi kedua yang bertema '???', yang berhadiah VR dan Air Cooler",
-      //~ date: "1 Jan 2027 – 31 Mar 2027",
-      //~ url: "pages/post/LombaAnimasi2/index.html"
-    //~ },
+	{
+      title: "Lomba Animasi #2",
+      image: "assets/img/pupu_walk.gif",
+      description: "Lomba animasi kedua yang bertema 'Dunia Baru', yang berhadiah VR dan Air Cooler",
+      date: "1 Jan 2027 – 31 Mar 2027",
+      url: "pages/post/LombaAnimasi2/index.html"
+    },
     {
       title: "Lomba Animasi #1",
       image: "assets/img/fp_lomba.gif",
@@ -123,13 +124,13 @@
       description: "Workshop animasi bersama animator Husain Untoro",
       date: "15 Oktober 2022",
       url: "https://www.youtube.com/watch?v=Zmgl-kbvYo4&list=PLcK5CzaVPK2k3U911kyHZCECQW3LmML1y"
-    },
-    {
-      title: "Group dibuat",
-      image: "",
-      description: "Group Traditional Animator Indonesia (T.A.I) dibuat",
-      date: "16 April 2022"
     }
+    //~ {
+      //~ title: "Group dibuat",
+      //~ image: "",
+      //~ description: "Group Traditional Animator Indonesia (T.A.I) dibuat",
+      //~ date: "16 April 2022"
+    //~ }
   ];
 
   const eventGrid = document.querySelector("#eventGrid");
